@@ -1,0 +1,12 @@
+{
+  "_note": "TRELLIS2 driver: soldier/worker/creep refs (anim_units3d_ref.json) + the existing clean hero ref; outputs straight into art/models3d/ where unit.gd's 3D branch picks them up.",
+  "category": "units3d",
+  "subdir": "frostbound",
+  "output_dir": "../game/art/models3d",
+  "assets": [
+    {"name": "soldier", "image": "../art_source/units3d_ref/soldier.png"},
+    {"name": "worker", "image": "../art_source/units3d_ref/worker.png"},
+    {"name": "creep", "image": "../art_source/units3d_ref/creep.png"},
+    {"name": "hero_frost", "image": "../art_source/hero_ref/hero_ref.png"}
+  ]
+}

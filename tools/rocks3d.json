@@ -1,0 +1,24 @@
+{
+  "_note": [
+    "TRELLIS2 driver for the MB organic rock props (map overhaul — replaces the",
+    "box-shaped border rocks / rock scatter with natural boulders). Reference",
+    "images come from tools/anim_rocks_ref.json into art_source/rocks_ref/.",
+    "NOTE: run_3d_buildings.py OUT_DIR is hardcoded to art/buildings_3d, so the",
+    "rocks land there alongside buildings (coexist by distinct name); tools/",
+    "run_rocks3d.sh then decimates each into game/art/models3d/<name>.glb.",
+    "Integration: border ring DONE (dd48b0b — ONE rock model instanced at varied",
+    "scale; boulder/pebbles optional, TRELLIS2 OOM'd 12-28). Rock-scatter 3D",
+    "upgrade + rocks3d_test = open options — see contexts/wc3-rts-build.md.",
+    "",
+    "Dry-run (no GPU):  python3 run_3d_buildings.py --pack rocks3d.json",
+    "Real run: use tools/run_rocks3d.sh (detached; chains ref gen + this)."
+  ],
+  "category": "rocks3d",
+  "subdir": "frostbound",
+  "output_dir": "../game/art/buildings_3d",
+  "assets": [
+    {"name": "boulder", "image": "../art_source/rocks_ref/boulder.png"},
+    {"name": "rock", "image": "../art_source/rocks_ref/rock.png"},
+    {"name": "pebbles", "image": "../art_source/rocks_ref/pebbles.png"}
+  ]
+}

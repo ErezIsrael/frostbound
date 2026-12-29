@@ -1,0 +1,11 @@
+{
+  "style_prefix": "stylized painterly fantasy real-time strategy game unit art, frozen northern realm theme, blue-teal palette with warm accents, clean readable silhouette, three-quarter view, plain uniform medium-gray background, even soft studio lighting, no cast shadow, no ground plane, full body visible head to feet, centered composition, no text, no watermark, no UI",
+  "assets": [
+    {"name": "soldier", "category": "units3d_ref", "width": 1024, "height": 1024, "seed": 919191,
+     "prompt": "a stout fantasy footman soldier in blue-steel plate armor with a rounded open helm, a one-handed sword and a small kite shield"},
+    {"name": "worker", "category": "units3d_ref", "width": 1024, "height": 1024, "seed": 929292,
+     "prompt": "a humble peasant worker in a brown leather apron and hood, carrying a woodcutter's axe over one shoulder"},
+    {"name": "creep", "category": "units3d_ref", "width": 1024, "height": 1024, "seed": 939393,
+     "prompt": "a hulking frost troll beast with pale blue-gray fur, two small curved horns, glowing amber eyes, clawed hands and feet, hunched heavy stance"}
+  ]
+}

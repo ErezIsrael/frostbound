@@ -1,0 +1,15 @@
+{
+  "style_prefix": "stylized painterly fantasy real-time strategy game ornamental prop art, ancient alien warden trial-ground theme, luminous cyan-violet crystal accents on weathered pale stone, constructed biome aesthetic, clean readable silhouette, three-quarter view, plain uniform medium-gray background, even soft studio lighting, no cast shadow, no ground plane, full prop visible head to base, centered composition, no text, no watermark, no UI",
+  "assets": [
+    {"name": "warden_crystal", "category": "ornaments_ref", "width": 1024, "height": 1024, "seed": 717171,
+     "prompt": "a cluster of glowing cyan-violet crystal shards rising from a broken pale-stone base, faceted geometric prisms with inner light, an alien warden technology relic"},
+    {"name": "ruin_fragment", "category": "ornaments_ref", "width": 1024, "height": 1024, "seed": 727272,
+     "prompt": "a broken ancient stone pillar fragment with a cracked arch section, moss and small glowing crystal growths in the fractures, weathered carved edges"},
+    {"name": "statue", "category": "ornaments_ref", "width": 1024, "height": 1024, "seed": 737373,
+     "prompt": "a weathered stone statue of a hooded warden guardian figure, eroded carved robes, a single glowing crystal inlaid in the chest, standing on a cracked plinth"},
+    {"name": "fountain", "category": "ornaments_ref", "width": 1024, "height": 1024, "seed": 747474,
+     "prompt": "a circular stone fountain basin with glowing pale-blue liquid light overflowing the rim, geometric warden carvings, a central crystal spout"},
+    {"name": "banner_pole", "category": "ornaments_ref", "width": 1024, "height": 1024, "seed": 757575,
+     "prompt": "a tall stone banner pole with a hanging violet-trimmed pennant flag bearing a glowing crystal emblem, a weathered metal finial on top"}
+  ]
+}

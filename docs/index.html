@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trialground (The Warden's Game) — a fast fantasy trial-combat RTS/MOBA hybrid</title>
+<meta name="description" content="Trialground: alien Wardens run a Trial arena where champions of four rival species fight. A classic-RTS x Dota-inspired hybrid built with Godot, with hero kits, LAN play for 2-5, and a fully procedural audio stack.">
+<style>
+  :root{
+    --bg:#0b1020; --bg2:#101830; --panel:#151f3a; --line:#2a3a63;
+    --ink:#e8edf7; --dim:#9fb0d0; --frost:#7fd4ff; --storm:#c9a6ff;
+    --gold:#f2c14e; --green:#8fe39a;
+  }
+  *{box-sizing:border-box; margin:0; padding:0}
+  body{
+    background:radial-gradient(1200px 600px at 50% -100px, #16224a 0%, var(--bg) 60%) fixed, var(--bg);
+    color:var(--ink); font:16px/1.6 system-ui, "Segoe UI", Roboto, sans-serif;
+  }
+  .wrap{max-width:1000px; margin:0 auto; padding:0 20px}
+  header{padding:64px 0 28px; text-align:center}
+  .badge{display:inline-block; border:1px solid var(--line); color:var(--gold);
+    padding:3px 12px; border-radius:999px; font-size:13px; letter-spacing:.08em; text-transform:uppercase}
+  h1{font-size:56px; letter-spacing:.06em; margin:18px 0 6px;
+     background:linear-gradient(180deg,#ffffff, #9fc7ee); -webkit-background-clip:text; background-clip:text; color:transparent}
+  .tag{color:var(--dim); font-size:19px; max-width:640px; margin:0 auto}
+  .cta{margin-top:22px}
+  .btn{display:inline-block; text-decoration:none; color:#08101f; background:linear-gradient(180deg,#aee2ff,#5db6e8);
+    padding:10px 22px; border-radius:8px; font-weight:600; margin:0 6px}
+  .btn.ghost{background:transparent; color:var(--frost); border:1px solid var(--line)}
+  section{padding:42px 0}
+  h2{font-size:26px; margin-bottom:6px; color:var(--frost); letter-spacing:.03em}
+  .sub{color:var(--dim); margin-bottom:22px}
+  .grid{display:grid; gap:14px}
+  .g2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+  .g3{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+  .card{background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:18px}
+  .card h3{font-size:17px; margin-bottom:6px}
+  .card p{color:var(--dim); font-size:14.5px}
+  .hero-card{display:flex; gap:16px; align-items:center}
+  .hero-card img{width:96px; height:auto; image-rendering:auto;
+    filter:drop-shadow(0 6px 14px rgba(0,0,0,.5))}
+  .hero-card .frost h3{color:var(--frost)} .hero-card .storm h3{color:var(--storm)}
+  .shot{width:100%; border-radius:12px; border:1px solid var(--line); display:block}
+  .cap{color:var(--dim); font-size:13.5px; margin-top:8px; text-align:center}
+  ul.k{list-style:none} ul.k li{padding:3px 0; color:var(--dim)}
+  ul.k b{color:var(--ink)}
+  code{background:#0d1428; border:1px solid var(--line); padding:1px 7px; border-radius:6px; font-size:14px}
+  pre{background:#0d1428; border:1px solid var(--line); padding:14px; border-radius:10px; overflow-x:auto; font-size:14px; color:#cfe0ff}
+  footer{border-top:1px solid var(--line); margin-top:40px; padding:26px 0 44px; color:var(--dim); font-size:13.5px}
+  footer a{color:var(--frost); text-decoration:none}
+  .pill{display:inline-block; background:#0d1428; border:1px solid var(--line); color:var(--dim);
+    border-radius:999px; padding:2px 10px; font-size:12.5px; margin:2px 4px 2px 0}
+</style>
+</head>
+<body>
+
+<header class="wrap">
+  <span class="badge">In development · LAN-ready · Godot 4</span>
+  <h1>FROSTBOUND</h1>
+  <p class="tag">A hero-first RTS / MOBA hybrid in the spirit of classic real-time strategy
+  and Dota — two game modes on one engine, play solo against AI or over LAN with friends.</p>
+  <div class="cta">
+    <a class="btn" href="https://github.com/ErezIsrael/frostbound">Source on GitHub</a>
+    <a class="btn ghost" href="#modes">Explore the modes</a>
+  </div>
+</header>
+
+<section class="wrap" id="modes">
+  <h2>Two modes, one engine</h2>
+  <p class="sub">Practice vs AI is the primary loop; both modes support 2–5 players over LAN.</p>
+  <div class="grid g2">
+    <div class="card">
+      <h3>⚔ Classic</h3>
+      <p>The original RTS layer: workers, gold &amp; lumber economy, six buildings,
+      creep camps with item drops, fog of war, and a scripted enemy AI that gathers,
+      builds, trains, and attacks in waves. Raze the enemy Town Hall to win.</p>
+    </div>
+    <div class="card">
+      <h3>🛡 Hero Arena</h3>
+      <p>The Dota-like layer: one hero per player with a unique spell kit, lane creeps,
+      last-hit gold, a six-item shop, hero-kill bounties, and a small escort squad that
+      grows through tiers. Protect your hero — its death pays the enemy a bounty.</p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap">
+  <h2>The Trial &amp; its champions</h2>
+  <p class="sub">Alien Wardens run a Trial arena. Four rival species field champions — each a
+  unique 3-spell kit + 1 ultimate with mana and cooldowns. Data-driven abilities: new kits are content, not code.</p>
+  <div class="grid g2">
+    <div class="card"><h3>Orr — crystal titans</h3><p>Stasis school: shields, slowing fields and crystal
+      bulwarks. Holds the line while the swarm does the counting.</p></div>
+    <div class="card"><h3>Vess — chitin swarm</h3><p>Surge school: rapid bio-attacks and a hungry
+      ultimate. Numbers, pressure, and bite.</p></div>
+    <div class="card"><h3>Ninth — machine-holograms</h3><p>Precision optics and surge bursts; a
+      calculated kit that rewards last-hits.</p></div>
+    <div class="card"><h3>Veil — phase predators</h3><p>Blink and decoy tricks; strike from between
+      phases and vanish.</p></div>
+  </div>
+  <p style="margin-top:14px">
+    <span class="pill">Races: Orr · Vess · Ninth · Veil</span>
+    <span class="pill">School live: Stasis</span><span class="pill">School live: Surge</span>
+    <span class="pill">Planned: biomass</span><span class="pill">Planned: void</span>
+  </p>
+</section>
+
+<section class="wrap">
+  <h2>In the game</h2>
+  <div class="grid g3">
+    <div class="card"><h3>LAN multiplayer</h3><p>Host-authoritative ENet netcode with a lobby +
+      match-config sync, verified between two and three real processes; disconnect → AI takeover +
+      side reclaim.</p></div>
+    <div class="card"><h3>AI opponents</h3><p>Easy / Normal / Hard difficulties with distinct wave timing,
+      army caps, and economy; the AI hero casts its kit and defends its base.</p></div>
+    <div class="card"><h3>Dota economy</h3><p>Lane creeps, last-hit gold, passive trickle, hero bounties,
+      and an item shop — damage, armor, HP, and speed gear for your hero.</p></div>
+    <div class="card"><h3>3D world</h3><p>AI-generated 3D buildings/units (TRELLIS2 pipeline),
+      instanced alien-ruin perimeter, terrain relief, and A*/BFS pathfinding around obstacles.</p></div>
+    <div class="card"><h3>Zero audio assets</h3><p>Every sound effect and the ambient music loop are
+      synthesized at runtime as raw PCM — the whole stack stays open-source-only.</p></div>
+    <div class="card"><h3>Tested</h3><p>60 headless test scenes covering economy, combat math, spells,
+      HUD, win conditions, AI difficulty, pathfinding, onboarding, lobby, and the LAN pair.</p></div>
+  </div>
+</section>
+
+<section class="wrap">
+  <h2>Screenshot</h2>
+  <img class="shot" src="assets/screenshot.png" alt="Trialground in-game screenshot — a Champion Trial on the Summer Meadow map">
+  <p class="cap">Champion Trial on Summer Meadow — solo practice match (development build).</p>
+</section>
+
+<section class="wrap">
+  <h2>Run it</h2>
+  <p class="sub"><b>Just want to play?</b> <a href="https://github.com/ErezIsrael/frostbound/releases/download/v0.2/frostbound-0.2-win-x64.zip"><b>Download the game</b></a> (Windows x64, ~850 MB) — one self-contained file; no Godot, no toolchain, nothing to install.</p>
+  <p class="sub">Then: <b>1)</b> unzip the download (right-click → Extract All). <b>2)</b> double-click <b>frostbound.exe</b>. If Windows shows a blue “Windows protected your PC” window: <b>More info → Run anyway</b> (the game isn’t code-signed; the SHA256 checksum is on the release page).</p>
+  <p class="sub">Or run from source: needs Godot 4.8 (open source); the repo carries the export flow.</p>
+  <pre>git clone https://github.com/ErezIsrael/frostbound.git
+cd frostbound/game
+godot 4.8 --path .        # or open project.godot in the editor and press F5</pre>
+  <p class="sub" style="margin-top:14px">Solo: pick a mode and play. LAN: one player hosts, friends join by IP.</p>
+</section>
+
+<footer class="wrap">
+  <p><b style="color:var(--ink)">Trialground (The Warden's Game)</b> — built with <a href="https://godotengine.org">Godot 4.8</a> + GDScript.
+  All art is generated with open/local pipelines (Z-Image Turbo, TRELLIS2); all audio is synthesized in code.</p>
+  <p style="margin-top:6px">A fan project inspired by classic RTS/MOBA mechanics — not affiliated with, or using assets from,
+  any existing game franchise. Mechanics only.</p>
+</footer>
+
+</body>
+</html>
