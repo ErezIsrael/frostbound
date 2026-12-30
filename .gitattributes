@@ -1,0 +1,21 @@
+# Pin line endings: text files are stored LF-normalized in the repo.
+# (Project syncs between Linux dev box and Windows test machine; this
+# prevents CRLF churn from flipping whole files in diffs.)
+* text=auto eol=lf
+
+# Binary types that must never be touched
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.glb binary
+*.fbx binary
+*.exe binary
+*.pck binary
+*.ico binary
+*.wav binary
+*.ogg binary
+*.mp3 binary
+*.mp4 binary
+*.zip binary
+*.tar binary
+*.gz binary

@@ -1,0 +1,28 @@
+{
+  "_note": [
+    "One-asset DRIVER CONFIG for tools/run_3d_buildings.py — NOT a Z-Image",
+    "generation pack. Feeds the single Frostwarden hero sprite through the",
+    "ComfyUI TRELLIS2 image->3D pipeline as an end-to-end converter test.",
+    "",
+    "Paths are relative to the tools/ directory (the documented cwd).",
+    "",
+    "Dry-run first (no GPU), from the tools/ directory:",
+    "  python3 run_3d_buildings.py --pack anim_hero3d_test.json",
+    "",
+    "Real run (detached; --run is the explicit GPU opt-in — when the GPU is",
+    "shared with other services, run it detached; the script restores the GPU",
+    "owner in its finally block):",
+    "  setsid nohup python3 run_3d_buildings.py --pack anim_hero3d_test.json --run > run_hero3d.log 2>&1 &",
+    "",
+    "Expected output: game/art/heroes_3d/hero_frostwarden.glb (project-root relative)"
+  ],
+  "category": "hero3d",
+  "subdir": "frostbound",
+  "output_dir": "../game/art/heroes_3d",
+  "assets": [
+    {
+      "name": "hero_frostwarden",
+      "image": "../art_source/hero_ref/hero_ref.png"
+    }
+  ]
+}

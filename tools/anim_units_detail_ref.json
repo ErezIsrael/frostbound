@@ -1,0 +1,11 @@
+{
+  "style_prefix": "stylized painterly fantasy real-time strategy game unit art, high detail, visible faces and hands, painted heraldry and weathered metal, distinct per-unit color accents (NOT uniform team color), clean readable silhouette, three-quarter view, plain uniform medium-gray background, bright even studio lighting, no cast shadow, no ground plane, full body visible head to feet, centered composition, no text, no watermark, no UI",
+  "assets": [
+    {"name": "soldier", "category": "units3d_ref_detail", "width": 1024, "height": 1024, "seed": 710001,
+     "prompt": "a fantasy footman soldier with a visible stern face, painted steel plate with a gold heraldic stripe and weathered edges, a dented kite shield with a painted emblem, an arming sword, varied non-uniform colors"},
+    {"name": "worker", "category": "units3d_ref_detail", "width": 1024, "height": 1024, "seed": 710002,
+     "prompt": "a peasant worker with a visible friendly face, rolled sleeves, a leather apron with tool loops and a hood, carrying a woodcutter's axe, warm varied earth tones"},
+    {"name": "creep", "category": "units3d_ref_detail", "width": 1024, "height": 1024, "seed": 710003,
+     "prompt": "a frost troll beast with a visible face and glowing eyes, pale blue-white fur with darker mottled markings, curved horns, clawed hands, hunched stance, detailed"}
+  ]
+}

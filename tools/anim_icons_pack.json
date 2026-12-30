@@ -1,0 +1,21 @@
+{
+  "style_prefix": "game ability icon, stylized painterly fantasy style, frozen northern realm theme, single centered emblem, bold readable shape, plain dark background, no text, no watermark, no frame, no UI",
+  "assets": [
+    {"name": "frost_strike", "category": "icons", "width": 1024, "height": 1024, "seed": 717171,
+     "prompt": "an ice-covered sword blade emblem wreathed in frost mist"},
+    {"name": "frost_shield", "category": "icons", "width": 1024, "height": 1024, "seed": 727272,
+     "prompt": "a round shield made of ice crystals glowing pale blue"},
+    {"name": "ice_shards", "category": "icons", "width": 1024, "height": 1024, "seed": 737373,
+     "prompt": "a burst of sharp ice shards radiating outward in a circle"},
+    {"name": "blizzard", "category": "icons", "width": 1024, "height": 1024, "seed": 747474,
+     "prompt": "a swirling snowstorm vortex emblem with wind streaks"},
+    {"name": "shock", "category": "icons", "width": 1024, "height": 1024, "seed": 757575,
+     "prompt": "a single jagged lightning bolt emblem in electric blue-white"},
+    {"name": "chain_lightning", "category": "icons", "width": 1024, "height": 1024, "seed": 767676,
+     "prompt": "a forked lightning arc splitting into multiple branches"},
+    {"name": "static_field", "category": "icons", "width": 1024, "height": 1024, "seed": 777777,
+     "prompt": "a crackling ring of electric sparks forming a circle"},
+    {"name": "storm_surge", "category": "icons", "width": 1024, "height": 1024, "seed": 787878,
+     "prompt": "a storm cloud emblem with a massive lightning strike beneath it"}
+  ]
+}

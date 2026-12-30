@@ -1,0 +1,11 @@
+{
+  "_note": "Detailed-units TRELLIS2 driver: detail refs -> art/units_detail; run_units_detail.sh decimates into art/models3d (same filenames).",
+  "category": "units3d_detail",
+  "subdir": "frostbound",
+  "output_dir": "../game/art/units_detail",
+  "assets": [
+    {"name": "soldier", "image": "../art_source/units3d_ref_detail/soldier.png"},
+    {"name": "worker", "image": "../art_source/units3d_ref_detail/worker.png"},
+    {"name": "creep", "image": "../art_source/units3d_ref_detail/creep.png"}
+  ]
+}

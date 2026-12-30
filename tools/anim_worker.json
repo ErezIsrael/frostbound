@@ -1,0 +1,25 @@
+{
+  "style_prefix": "stylized painterly fantasy real-time strategy game art, frozen northern realm theme, blue-teal palette with warm torchlight accents, clean readable silhouette, high detail, full-body side-view game unit, plain dark background, centered composition, no text, no watermark, no UI",
+  "assets": [
+    {"name": "worker_walk_0", "category": "worker_walk", "width": 1024, "height": 1024, "seed": 424242,
+     "prompt": "a burly mountain worker dwarf wearing a fur-lined tunic and leather helmet, sturdy belt and boots, carrying a pickaxe over his shoulder, mid-stride walking in place, right leg forward, left arm swung forward, side view"},
+    {"name": "worker_walk_1", "category": "worker_walk", "width": 1024, "height": 1024, "seed": 424242,
+     "prompt": "a burly mountain worker dwarf wearing a fur-lined tunic and leather helmet, sturdy belt and boots, carrying a pickaxe over his shoulder, walking in place, legs passing together upright, arms relaxed at sides, side view"},
+    {"name": "worker_walk_2", "category": "worker_walk", "width": 1024, "height": 1024, "seed": 424242,
+     "prompt": "a burly mountain worker dwarf wearing a fur-lined tunic and leather helmet, sturdy belt and boots, carrying a pickaxe over his shoulder, mid-stride walking in place, left leg forward, right arm swung forward, side view"},
+    {"name": "worker_walk_3", "category": "worker_walk", "width": 1024, "height": 1024, "seed": 424242,
+     "prompt": "a burly mountain worker dwarf wearing a fur-lined tunic and leather helmet, sturdy belt and boots, carrying a pickaxe over his shoulder, walking in place, legs passing together upright, side view"},
+    {"name": "worker_walk_4", "category": "worker_walk", "width": 1024, "height": 1024, "seed": 424242,
+     "prompt": "a burly mountain worker dwarf wearing a fur-lined tunic and leather helmet, sturdy belt and boots, carrying a pickaxe over his shoulder, mid-stride walking in place, right leg forward, side view"},
+    {"name": "worker_walk_5", "category": "worker_walk", "width": 1024, "height": 1024, "seed": 424242,
+     "prompt": "a burly mountain worker dwarf wearing a fur-lined tunic and leather helmet, sturdy belt and boots, carrying a pickaxe over his shoulder, walking in place, legs passing together upright, side view"},
+    {"name": "worker_idle_0", "category": "worker_idle", "width": 1024, "height": 1024, "seed": 515151,
+     "prompt": "a burly mountain worker dwarf wearing a fur-lined tunic and leather helmet, sturdy belt and boots, standing still idle, weight centered, arms at sides, pickaxe resting on shoulder, side view"},
+    {"name": "worker_idle_1", "category": "worker_idle", "width": 1024, "height": 1024, "seed": 515151,
+     "prompt": "a burly mountain worker dwarf wearing a fur-lined tunic and leather helmet, sturdy belt and boots, standing still idle, slight forward lean, calm breathing, pickaxe resting on shoulder, side view"},
+    {"name": "worker_idle_2", "category": "worker_idle", "width": 1024, "height": 1024, "seed": 515151,
+     "prompt": "a burly mountain worker dwarf wearing a fur-lined tunic and leather helmet, sturdy belt and boots, standing still idle, subtle weight shift onto one leg, pickaxe resting on shoulder, side view"},
+    {"name": "worker_idle_3", "category": "worker_idle", "width": 1024, "height": 1024, "seed": 515151,
+     "prompt": "a burly mountain worker dwarf wearing a fur-lined tunic and leather helmet, sturdy belt and boots, standing still idle, arms at sides, relaxed posture, pickaxe resting on shoulder, side view"}
+  ]
+}

@@ -1,0 +1,48 @@
+# Godot editor cache + build artifacts
+game/.godot/
+game/export/
+
+# Internal dev-workflow script (syncs to a specific LAN machine)
+game/sync_to_laptop.sh
+
+# Internal agent-automation tooling (machine-specific paths + wake prompts)
+tools/gpu_job_watch.sh
+
+# Heavy art-pipeline intermediates (regenerable via tools/)
+game/art/buildings_3d/
+game/art/heroes_3d/
+game/art/mixamo_upload/
+game/art/models3d/backup_rigs/
+game/art/models3d/rigs/
+game/art/models3d/*_Image_*.png
+game/art/models3d/*_Image_*.png.import
+game/art/models3d/hero_frost_[0-9]*.png
+game/art/models3d/hero_frost_[0-9]*.png.import
+game/art/units3d_ref/
+
+# Python pipeline caches
+tools/.venv/
+tools/__pycache__/
+tools/*.log
+tools/*.bak
+tools/.gpu_jobs/
+
+# Raw generations + internal agent workspace files (not part of the public source)
+art_source/
+AGENTS.md
+contexts/
+.testloop/
+
+# OS noise
+.DS_Store
+Thumbs.db
+tools/intake_timer.sh
+
+# Private planning docs (name the reference game explicitly — public rule forbids it)
+ROADMAP-lan-party.md
+game/art/units3d_bright/
+game/art/units_detail/
+AGENTS.md.bak_*
+tools/capture_probe.sh
+tools/rocks3d.json
+tools/run_rocks3d.sh
