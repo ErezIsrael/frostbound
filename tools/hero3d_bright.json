@@ -1,0 +1,9 @@
+{
+  "_note": "Hero bright TRELLIS2 driver: bright hero ref -> art/units3d_bright/hero_frost.glb; run_hero_bright.sh decimates into art/models3d/hero_frost.glb (same filename, no code change).",
+  "category": "units3d_bright",
+  "subdir": "frostbound",
+  "output_dir": "../game/art/units3d_bright",
+  "assets": [
+    {"name": "hero_frost", "image": "../art_source/units3d_ref_bright/hero_frost.png"}
+  ]
+}

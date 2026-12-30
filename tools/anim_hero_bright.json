@@ -1,0 +1,7 @@
+{
+  "style_prefix": "stylized painterly fantasy real-time strategy game hero unit art, vivid saturated color, high contrast, crisp clean readable silhouette, strong rim lighting, three-quarter view, plain uniform medium-gray background, bright even studio lighting, no cast shadow, no ground plane, full body visible head to feet, centered composition, no text, no watermark, no UI",
+  "assets": [
+    {"name": "hero_frost", "category": "units3d_ref_bright", "width": 1024, "height": 1024, "seed": 616161,
+     "prompt": "a tall frost knight in heavy polished plate armor trimmed with pale blue fur, a horned ice-blue helm with a faint cyan glow, a rune-etched longsword in his right hand and a kite shield on his left arm, A-pose, vivid saturated metal, strong highlights"}
+  ]
+}

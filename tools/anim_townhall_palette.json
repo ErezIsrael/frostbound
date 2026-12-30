@@ -1,0 +1,7 @@
+{
+  "style_prefix": "stylized painterly fantasy real-time strategy game building art, warm sandstone and bone masonry palette with dark basalt trim, faint teal Warden-glow seams, clean readable silhouette, three-quarter view, plain uniform medium-gray background, even soft studio lighting, no cast shadow, no ground plane, full building visible head to base, centered composition, no text, no watermark, no UI",
+  "assets": [
+    {"name": "town_hall", "category": "townhall_ref", "width": 1024, "height": 1024, "seed": 737373,
+     "prompt": "a compact fantasy RTS town hall keep: four stubby corner towers with dark conical basalt roofs, a central arched gate with a small glowing teal crest, thick warm sandstone masonry walls with subtle teal seam glow and dark basalt buttresses, weathered but clean, no ice, no snow, no blue crystal"}
+  ]
+}

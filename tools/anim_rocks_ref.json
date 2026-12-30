@@ -1,0 +1,11 @@
+{
+  "style_prefix": "stylized painterly fantasy real-time strategy game rock prop art, weathered granite boulders with moss and lichen in the crevices, natural craggy irregular silhouettes, three-quarter view, plain uniform medium-gray background, even soft studio lighting, no cast shadow, no ground plane, full rock visible, centered composition, no text, no watermark, no UI",
+  "assets": [
+    {"name": "boulder", "category": "rocks_ref", "width": 1024, "height": 1024, "seed": 818181,
+     "prompt": "a large irregular granite boulder, angular weathered faces with green moss growing in the deep crevices, a natural craggy silhouette, earthy gray-brown stone"},
+    {"name": "rock", "category": "rocks_ref", "width": 1024, "height": 1024, "seed": 828282,
+     "prompt": "a medium angular rock fragment, weathered gray stone with pale lichen patches, jagged natural edges, a broken-out boulder piece"},
+    {"name": "pebbles", "category": "rocks_ref", "width": 1024, "height": 1024, "seed": 838383,
+     "prompt": "a small cluster of pebbles and rubble, weathered gray-brown stone, natural irregular scatter of five or six stones"}
+  ]
+}
