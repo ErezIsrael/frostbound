@@ -1,0 +1,7 @@
+{
+  "style_prefix": "",
+  "assets": [
+    {"name": "hero_ref", "category": "hero_ref", "width": 1024, "height": 1024, "seed": 313131,
+     "prompt": "a tall frost knight in heavy plate armor trimmed with pale blue fur, a horned ice-blue helm with a faint cyan glow, a rune-etched longsword held down at his side in his right hand, a kite shield on his left arm, standing in a symmetrical A-pose with both arms angled away from the body at 45 degrees, legs shoulder-width apart, facing three-quarter view toward the camera, full body visible head to feet, plain uniform medium-gray background, even soft studio lighting, no cast shadow, stylized painterly fantasy game character reference sheet"}
+  ]
+}

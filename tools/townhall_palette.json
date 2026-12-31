@@ -1,0 +1,12 @@
+{
+  "_note": "Town-hall palette TRELLIS2 driver (user playtest 12-30 via in-game report: 'the blue castel dosen't look good, redo it's colors'): sandstone/basalt/teal ref -> art/townhall_palette/town_hall.glb; run_townhall_palette.sh decimates into art/models3d/town_hall.glb (same filename, no code change).",
+  "category": "townhall_palette",
+  "subdir": "frostbound",
+  "output_dir": "../game/art/townhall_palette",
+  "assets": [
+    {
+      "name": "town_hall",
+      "image": "../art_source/townhall_ref/town_hall.png"
+    }
+  ]
+}

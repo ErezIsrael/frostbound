@@ -1,0 +1,9 @@
+{
+  "style_prefix": "stylized painterly fantasy real-time strategy game art, frozen northern realm theme, blue-teal palette with warm torchlight accents, clean readable silhouette, high detail, full-body side-view game unit, plain dark background, centered composition, no text, no watermark, no UI",
+  "assets": [
+    {"name": "creep", "category": "units", "width": 1024, "height": 1024, "seed": 474747,
+     "prompt": "a hulking frost troll beast with pale blue-gray fur, two small curved horns, glowing amber eyes, clawed hands and feet, hunched heavy stance, side view"},
+    {"name": "tree", "category": "units", "width": 1024, "height": 1024, "seed": 585858,
+     "prompt": "a snow-laden pine tree with a sturdy brown trunk and layered blue-green branches dusted with white snow, side view, full tree visible"}
+  ]
+}

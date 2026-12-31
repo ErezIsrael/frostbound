@@ -1,0 +1,19 @@
+{
+  "style_prefix": "stylized painterly fantasy real-time strategy game art, frozen northern realm theme, blue-teal palette with warm gold accents, clean readable silhouette, centered composition, plain dark background, no text, no watermark, no UI",
+  "assets": [
+    {"name": "mine", "category": "units", "width": 1024, "height": 1024, "seed": 818181,
+     "prompt": "a rugged grey rock outcrop crusted with glittering veins of raw gold ore, small golden nuggets embedded in the stone, side view, full outcrop visible"},
+    {"name": "item_strength", "category": "units", "width": 1024, "height": 1024, "seed": 828282,
+     "prompt": "a small game item icon of a bronze amulet pendant with a red gem, glowing faint warm light, side view, centered"},
+    {"name": "item_armor", "category": "units", "width": 1024, "height": 1024, "seed": 838383,
+     "prompt": "a small game item icon of a blue steel jewel set in a silver ring, glowing faint cool light, side view, centered"},
+    {"name": "item_hp", "category": "units", "width": 1024, "height": 1024, "seed": 848484,
+     "prompt": "a small game item icon of a green emerald amulet pendant on a leather cord, glowing faint green light, side view, centered"},
+    {"name": "item_speed", "category": "units", "width": 1024, "height": 1024, "seed": 858585,
+     "prompt": "a small game item icon of a pair of worn leather boots with winged heels, glowing faint white light, side view, centered"},
+    {"name": "item_vitality", "category": "units", "width": 1024, "height": 1024, "seed": 868686,
+     "prompt": "a small game item icon of a pulsing crimson crystal chip embedded in a stone fragment, glowing faint red light, side view, centered"},
+    {"name": "item_war", "category": "units", "width": 1024, "height": 1024, "seed": 878787,
+     "prompt": "a small game item icon of a golden talisman charm shaped like a crossed sword and shield, glowing faint orange light, side view, centered"}
+  ]
+}

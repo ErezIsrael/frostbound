@@ -1,0 +1,11 @@
+{
+  "_note": "Bright-units TRELLIS2 driver: bright refs (anim_units3d_bright.json) -> intermediate art/units3d_bright/; run_units3d_bright.sh phase 3 decimates into art/models3d/ (same filenames, so no code change to load them).",
+  "category": "units3d_bright",
+  "subdir": "frostbound",
+  "output_dir": "../game/art/units3d_bright",
+  "assets": [
+    {"name": "soldier", "image": "../art_source/units3d_ref_bright/soldier.png"},
+    {"name": "worker", "image": "../art_source/units3d_ref_bright/worker.png"},
+    {"name": "creep", "image": "../art_source/units3d_ref_bright/creep.png"}
+  ]
+}

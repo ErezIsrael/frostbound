@@ -1,0 +1,27 @@
+{
+  "_note": [
+    "TRELLIS2 driver: the six Frostbound building reference images (generated",
+    "by tools/anim_buildings_ref.json into art_source/buildings3d_ref/) through",
+    "the ComfyUI TRELLIS2 image->3D pipeline. Outputs land in",
+    "game/art/buildings_3d/<name>.glb; tools/run_buildings3d.sh then decimates",
+    "each into game/art/models3d/<name>.glb where Visuals.building_model3d",
+    "(BUILDING_3D_KEYS) picks them up in-game.",
+    "",
+    "Dry-run (no GPU):  python3 run_3d_buildings.py --pack buildings3d.json",
+    "Real run: use tools/run_buildings3d.sh (detached; chains ref gen + this).",
+    "",
+    "Input-quality rule (guildfolk): refs must be plain-bg 3/4 view, even light,",
+    "no cast shadow — raw side-view sprites produce flat-relief card meshes."
+  ],
+  "category": "buildings3d",
+  "subdir": "frostbound",
+  "output_dir": "../game/art/buildings_3d",
+  "assets": [
+    {"name": "town_hall", "image": "../art_source/buildings3d_ref/town_hall.png"},
+    {"name": "farm", "image": "../art_source/buildings3d_ref/farm.png"},
+    {"name": "barracks", "image": "../art_source/buildings3d_ref/barracks.png"},
+    {"name": "tower", "image": "../art_source/buildings3d_ref/tower.png"},
+    {"name": "blacksmith", "image": "../art_source/buildings3d_ref/blacksmith.png"},
+    {"name": "altar", "image": "../art_source/buildings3d_ref/altar.png"}
+  ]
+}

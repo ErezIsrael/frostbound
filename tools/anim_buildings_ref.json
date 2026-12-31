@@ -1,0 +1,17 @@
+{
+  "style_prefix": "stylized painterly fantasy real-time strategy game building art, frozen northern realm theme, blue-teal stone and timber palette with warm torchlight accents, clean readable silhouette, three-quarter view, plain uniform medium-gray background, even soft studio lighting, no cast shadow, no ground plane, full building visible head to base, centered composition, no text, no watermark, no UI",
+  "assets": [
+    {"name": "town_hall", "category": "buildings3d_ref", "width": 1024, "height": 1024, "seed": 616161,
+     "prompt": "a large fortified stone town hall keep with blue-teal slate roofs, warm glowing windows, arched wooden double doors, small corner turrets, and a frozen banner flag on the central tower"},
+    {"name": "farm", "category": "buildings3d_ref", "width": 1024, "height": 1024, "seed": 626262,
+     "prompt": "a small sturdy wooden farmhouse with a snow-dusted thatched roof, warm light in the windows, and a low wooden fence around it"},
+    {"name": "barracks", "category": "buildings3d_ref", "width": 1024, "height": 1024, "seed": 636363,
+     "prompt": "a fortified military barracks hall with reinforced timber walls, a snow-covered roof, weapon racks by the entrance and a hanging blue banner"},
+    {"name": "tower", "category": "buildings3d_ref", "width": 1024, "height": 1024, "seed": 646464,
+     "prompt": "a tall slender defensive arrow tower of blue-teal stone with crenellations, a small conical roof and a glowing brazier at the top"},
+    {"name": "blacksmith", "category": "buildings3d_ref", "width": 1024, "height": 1024, "seed": 656565,
+     "prompt": "a stone smithy forge building with a tall chimney, an open front forge glowing warm orange, and an anvil beside the entrance"},
+    {"name": "altar", "category": "buildings3d_ref", "width": 1024, "height": 1024, "seed": 666666,
+     "prompt": "a mystical circular stone altar shrine with glowing pale-blue runes carved into it, floating ice crystals above the center and small braziers around the rim"}
+  ]
+}
